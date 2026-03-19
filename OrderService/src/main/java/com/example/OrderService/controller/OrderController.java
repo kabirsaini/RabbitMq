@@ -18,4 +18,7 @@ public class OrderController {
     public OrderResponse createOrder(@RequestBody OrderRequest orderRequest){
         return orderService.createOrder(orderRequest);
     }
+    public String Login(){
+        return "Welcome Kabir";
+    }
 }
